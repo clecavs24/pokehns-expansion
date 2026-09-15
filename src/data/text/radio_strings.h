@@ -24,7 +24,7 @@ static const u8 sRadioStationName_HoennSound[]  = _("Hoenn Sound");
 // Hoenn Sound
 // ==========================================================
 
-static const u8 sRadioText_Hoenn1[] = _("A Pokemon melody from a");
+static const u8 sRadioText_Hoenn1[] = _("A POKéMON melody from a");
 static const u8 sRadioText_Hoenn2[] = _("faraway region called HOENN!");
 static const u8 sRadioText_Hoenn3[] = _("Wild POKéMON from that region");
 static const u8 sRadioText_Hoenn4[] = _("may appear nearby!");
@@ -265,8 +265,8 @@ static const u8 sOPT_Report_Lapras_0[]  = _("MARY: A gentle giant takes");
 static const u8 sOPT_Report_Lapras_1[]  = _("the stage on today's show!");
 static const u8 sOPT_Report_Lapras_2[]  = _("OAK: It's the ocean ferry,");
 static const u8 sOPT_Report_Lapras_3[]  = _("our beloved LAPRAS!");
-static const u8 sOPT_Report_Lapras_4[]  = _("Seen in UNION CAVE, but only");
-static const u8 sOPT_Report_Lapras_5[]  = _("on Evenings. How curious!");
+static const u8 sOPT_Report_Lapras_4[]  = _("Seen in UNION CAVE, but");
+static const u8 sOPT_Report_Lapras_5[]  = _("nowhere else. How curious!");
 static const u8 sOPT_Report_Lapras_6[]  = _("MARY: So rare and peaceful!");
 static const u8 sOPT_Report_Lapras_7[]  = _("And it sings, too!");
 static const u8 sOPT_Report_Lapras_8[]  = _("OAK: Some say its songs calm");
